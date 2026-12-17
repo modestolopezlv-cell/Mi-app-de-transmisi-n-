@@ -1,0 +1,6 @@
+{
+  "name": "Onda Vivo",
+  "description": "Plataforma de transmisión de video en vivo en tiempo real con estudio multicapa, WebRTC y chat interactivo.",
+  "requestFramePermissions": ["camera", "microphone", "display-capture"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
